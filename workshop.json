@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lirin111/LirinsWorkshop/main/catalog/workshop.schema.json",
+  "schemaVersion": 1,
+  "id": "loco-motive-accessibility",
+  "name": "Loco Motive Accessibility",
+  "gameName": "Loco Motive",
+  "repo": "LocoMotive-Accessibility-Mod",
+  "description": {
+    "en": "Full screen reader support for Loco Motive for blind players. MelonLoader is installed automatically.",
+    "pl": "Pełna obsługa czytnika ekranu w Loco Motive dla osób niewidomych. MelonLoader instaluje się automatycznie.",
+    "fr": "Prise en charge complète du lecteur d'écran dans Loco Motive pour les joueurs aveugles. MelonLoader est installé automatiquement.",
+    "zh-Hant": "為全盲玩家在《Loco Motive》中加入完整的螢幕閱讀器支援。MelonLoader 會自動安裝。"
+  },
+  "stores": {
+    "steam": [
+      "1709880"
+    ],
+    "gog": [
+      "1690056578"
+    ],
+    "epic": []
+  },
+  "gameCheck": {
+    "anyOf": [
+      [
+        "Loco Motive.exe"
+      ]
+    ]
+  },
+  "gameExe": "Loco Motive.exe",
+  "asset": {
+    "include": [
+      "*.zip"
+    ],
+    "exclude": []
+  },
+  "install": {
+    "type": "files",
+    "files": [
+      {
+        "from": "Mods/LocoMotiveAccessibilityMod.dll",
+        "to": "Mods/"
+      },
+      {
+        "from": "*.dll",
+        "to": ""
+      }
+    ],
+    "obsoleteFiles": [
+      "Mods/LocoMotiveAccessibility.dll"
+    ],
+    "stripTopFolder": true
+  },
+  "loader": {
+    "name": "MelonLoader",
+    "version": "0.7.1",
+    "architecture": "auto",
+    "included": false
+  },
+  "installedCheck": {
+    "files": [
+      "Mods/LocoMotiveAccessibilityMod.dll"
+    ],
+    "knownHashes": [
+      {
+        "file": "Mods/LocoMotiveAccessibilityMod.dll",
+        "sha256": "571788cb2e01fcceddf0b270a8bdca85a848529959fb7b2a31b3cbf185a39f3b",
+        "version": "1.4.1"
+      },
+      {
+        "file": "Mods/LocoMotiveAccessibilityMod.dll",
+        "sha256": "f8126af812b0ec0ca65dda24cd7c27bd253d20d67d834e05b8a5e9116078d60e",
+        "version": "1.4.0"
+      }
+    ]
+  },
+  "processNames": [
+    "Loco Motive"
+  ]
+}
